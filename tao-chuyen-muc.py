@@ -160,6 +160,7 @@ def main():
             EBOOKS = {
                 "giac-ngu": ("Giấc Ngủ", "ebooks/giac-ngu.pdf", "Ấn bản tháng 11/2026"),
                 "quan-chieu": ("Quán Chiếu", "ebooks/quan-chieu.pdf", "Ấn bản tháng 11/2026"),
+                "song-dang-la": ("Sống Đang Là — Phần I: Buông Bỏ", "ebooks/song-dang-la-phan-1-buong-bo.pdf", "Ấn bản tháng 12/2026"),
             }
             khoi_ebook = ""
             if slug in EBOOKS:
