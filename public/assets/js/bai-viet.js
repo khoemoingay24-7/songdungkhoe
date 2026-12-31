@@ -258,7 +258,8 @@
   var EBOOKS = {
     'Giấc Ngủ': { khoa: 'sdk-ebook-giac-ngu-da-hien', pdf: 'https://media.songdungkhoe.com/ebooks/giac-ngu.pdf', mau: '#2E6F40' },
     'Quán Chiếu': { khoa: 'sdk-ebook-quan-chieu-da-hien', pdf: 'https://media.songdungkhoe.com/ebooks/quan-chieu.pdf', mau: '#8C5A2B' },
-    'Sống Đang Là': { khoa: 'sdk-ebook-song-dang-la-da-hien', pdf: 'https://media.songdungkhoe.com/ebooks/song-dang-la-phan-1-buong-bo.pdf', mau: '#8C5A2B' }
+    'Sống Đang Là': { khoa: 'sdk-ebook-song-dang-la-da-hien', pdf: 'https://media.songdungkhoe.com/ebooks/song-dang-la-phan-1-buong-bo.pdf', mau: '#8C5A2B' },
+    'Cơ Thể Lên Tiếng': { khoa: 'sdk-ebook-co-the-len-tieng-da-hien', pdf: 'https://media.songdungkhoe.com/ebooks/co-the-len-tieng-phan-1-lang-nghe-than-minh.pdf', mau: '#2E6F40' }
   };
   var bai = document.querySelector('article');
   if (!bai) return;
